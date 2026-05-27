@@ -185,7 +185,6 @@ A Select Columns node restricted the model to five standardized numeric operatio
 | **Iterations** | 30 iterations over 10 independent execution runs | Improves clustering stability and convergence consistency across runs |
 | **Initialization Method** | K-Means++ | Forces smarter center-point seed selection versus random initialization, accelerating mathematical convergence |
 | **Numerical Imputation** | Median | Protects cluster generation from distortion caused by extreme outliers (e.g., 50-hour delay anomalies) |
-| 
 | **Null Tolerance Threshold** | 99% | Necessary because 82% of rows contain zero delay minutes (on-time flights); a lower threshold would incorrectly drop critical columns |
 | **Standardization** | True | Prevents distance-related variables (thousands of miles) from mathematically overpowering delay variables (minutes) in Euclidean distance calculations |
 
@@ -379,7 +378,6 @@ This layer answers: *"How are operational patterns evolving over time?"*
 |---|---|
 | Exploratory Data Analysis | Python (pandas) |
 | Data Ingestion  | Microsoft Excel + Power Query |
-| Data Modeling | Excel Data Model (Power Pivot / OLAP) |
 | Pivot Analysis | Excel PivotTables + PivotCharts |
 | Core BI Platform | Oracle Analytics Desktop (OAD) v26.01 |
 
